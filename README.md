@@ -24,7 +24,6 @@ Framework는 "Other", Build Command / Output Directory는 비워 두세요.
 ## 파일 구성
 - `index.html`, `style.css`, `app.js`: 페이지
 - `pages/01~16.webp`: PDF 각 페이지 이미지
-- `aperion-labs-winter-guide.pdf`: 원본 PDF ("PDF 저장" 버튼)
 - `og.jpg`: 공유 미리보기 이미지
 - `vercel.json`: 캐시 설정
 
