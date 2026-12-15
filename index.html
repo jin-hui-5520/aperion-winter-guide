@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>APERION LABS · 예비 고2 겨울방학 입시 가이드</title>
+  <meta name="description" content="아페리온 랩스가 준비한 예비 고2 겨울방학 입시 가이드. 국어·영어·수학 선복습·선행 계획과 학생부 설계." />
+  <meta name="theme-color" content="#ffffff" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="APERION LABS · 예비 고2 겨울방학 입시 가이드" />
+  <meta property="og:description" content="당신을 위해 준비한 겨울방학 가이드가 도착했습니다. 봉투를 열어 확인해 보세요." />
+  <meta property="og:image" content="/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/pages/01.webp" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- clip path shared by the flap faces and its shadow -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="flapClip" clipPathUnits="objectBoundingBox">
+        <path d="M0,0 H1 V0.06 Q1,0.12 0.955,0.17 L0.565,0.925 Q0.5,1 0.435,0.925 L0.045,0.17 Q0,0.12 0,0.06 Z" />
+      </clipPath>
+      <clipPath id="flapClipUp" clipPathUnits="objectBoundingBox">
+        <path d="M0,1 H1 V0.94 Q1,0.88 0.955,0.83 L0.565,0.075 Q0.5,0 0.435,0.075 L0.045,0.83 Q0,0.88 0,0.94 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- ───────────── Intro : the envelope ───────────── -->
+  <main class="intro" id="intro">
+    <header class="brand-top">
+      <span class="brand-mark">APERION&nbsp;&nbsp;LABS</span>
+      <span class="brand-sub">Winter Guide 2026–27</span>
+    </header>
+
+    <div class="scene" id="scene">
+      <div class="envelope-wrap" id="envWrap">
+        <button class="envelope" id="envelope" type="button" aria-label="봉투 열기">
+          <span class="env-back"></span>
+
+          <span class="letter" id="letter">
+            <img src="/pages/01.webp" alt="" draggable="false" />
+          </span>
+
+          <span class="env-front">
+            <svg class="env-seams" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0,100 L44,60 Q50,55 56,60 L100,100" />
+            </svg>
+            <span class="env-foot">FOR&nbsp;&nbsp;THE&nbsp;&nbsp;WINTER&nbsp;&nbsp;AHEAD</span>
+          </span>
+
+          <span class="flap-shadow"><span></span></span>
+
+          <span class="flap" id="flap">
+            <span class="flap-face flap-out">
+              <span class="flap-mark">APERION<br />LABS</span>
+            </span>
+            <span class="flap-face flap-in"></span>
+          </span>
+
+          <span class="seal" id="seal" aria-hidden="true">
+            <span class="seal-ring"></span>
+            <span class="seal-mono">A</span>
+          </span>
+        </button>
+        <span class="floor-shadow" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <footer class="intro-copy" id="introCopy">
+      <p class="to">To. 예비 고2 학생과 학부모님께</p>
+      <p class="title">예비 고2 겨울방학 입시 가이드</p>
+      <button class="open-cta" id="openBtn" type="button">
+        <span>봉투 열어보기</span>
+      </button>
+    </footer>
+  </main>
+
+  <!-- ───────────── Viewer : one page at a time ───────────── -->
+  <section class="viewer" id="viewer" aria-hidden="true">
+    <header class="v-head">
+      <span class="brand-mark small">APERION&nbsp;&nbsp;LABS</span>
+      <span class="v-title">예비 고2 겨울방학 입시 가이드</span>
+      <nav class="v-actions">
+        <a class="ghost" href="/aperion-labs-winter-guide.pdf" download="APERION_LABS_예비고2_겨울방학_입시가이드.pdf">PDF 저장</a>
+        <button class="ghost" id="replayBtn" type="button">봉투로 돌아가기</button>
+      </nav>
+    </header>
+
+    <div class="v-body">
+      <button class="nav prev" id="prevBtn" type="button" aria-label="이전 페이지">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+
+      <div class="stage" id="stage">
+        <div class="stack-under u2"></div>
+        <div class="stack-under u1"></div>
+        <div class="sheets" id="sheets" role="img" aria-live="polite"></div>
+      </div>
+
+      <button class="nav next" id="nextBtn" type="button" aria-label="다음 페이지">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+
+    <footer class="v-foot">
+      <div class="counter"><span id="curNum">01</span><i></i><span id="totNum">16</span></div>
+      <div class="progress"><span id="progressBar"></span></div>
+      <p class="hint">← → 키 또는 스와이프로 넘기고, 페이지를 누르면 크게 볼 수 있어요</p>
+    </footer>
+  </section>
+
+  <!-- ───────────── Zoom overlay ───────────── -->
+  <div class="zoom" id="zoom" aria-hidden="true">
+    <button class="zoom-close" id="zoomClose" type="button" aria-label="닫기">닫기</button>
+    <div class="zoom-scroll" id="zoomScroll"><img id="zoomImg" alt="" /></div>
+  </div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
